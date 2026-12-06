@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms polecat_binary_dissector_reentrancy_blocked
+#print axioms polecat_binary_dissector_underpaid_rejected
+#print axioms polecat_binary_dissector_zero_owner_rejected
+#print axioms polecat_binary_dissector_mint_preserves_cap
+#print axioms polecat_binary_dissector_mint_conserves_supply_diff
+end LeanVerify
